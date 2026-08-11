@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="./BE PRODUCTIVE..png" alt="Banner" width="100% height = 50%">
-</p>
+<div style="width: 100%; height: 300px; overflow: hidden;">
+  <img src="./BE PRODUCTIVE..png" alt="Banner" style="width: 100%;">
+</div>
 
 <div align="center">
 
