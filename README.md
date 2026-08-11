@@ -1,6 +1,3 @@
-<div style="width: 100%; height: 300px; overflow: hidden;">
-  <img src="./BE PRODUCTIVE..png" alt="Banner" style="width: 100%;">
-</div>
 
 <div align="center">
 
@@ -28,39 +25,10 @@ I'm a 15-year-old developer from Greece passionate about robotics, embedded syst
 
 ---
 
-# Featured Projects
-
-### STEMNet Greece
-
-Community platform connecting Greek robotics clubs, makers, and STEM students through project sharing and open-source collaboration.
-
-**Repository:**  
-https://github.com/prodevmod/YOUR_STEMNET_REPO
-
----
-
-### Doctor Serverus
-
-An intelligent surgeon-assistance system built during a three-day hackathon and now evolving into an open-source robotics project.
-
-**Repository:**  
-https://github.com/prodevmod/YOUR_DOCTOR_SERVERUS_REPO
-
----
-
-### Hand-Controlled Race Car
-
-A gesture-controlled robotic vehicle using Arduino, embedded C++, wearable electronics, motion sensors, and wireless communication.
-
-**Repository:**  
-https://github.com/prodevmod/YOUR_HAND_CAR_REPO
-
----
-
 # Languages & Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,html,css,js,ts,react,nodejs,express,flask,mongodb,mysql,sqlite,git,github,linux,bash,docker,nginx,opencv,figma,vscode,markdown&perline=13"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,html,css,js,flask,mongodb,mysql,sqlite,git,github,linux,bash,docker,opencv,figma,vscode,markdown&perline=13"/>
 </p>
 
 ---
